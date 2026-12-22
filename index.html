@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | William Cerny</title>
+    <link rel="icon" type="image/png" href="resources/Favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 18px;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: #000 url('resources/GiantCutout.jpg') center center / cover no-repeat fixed;
+        }
+
+        .title, .small-title, .subtitle {
+            text-align: center;
+            font-family: 'Merriweather', Georgia, serif;
+            color: #fff; /* Light text for the dark sky background */
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .title span {
+            display: block;
+            font-size: 18px;
+            font-weight: normal;
+            margin-top: 5px;
+        }
+
+        /* Top Tab Bar */
+        .tab-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 15px;
+        }
+
+        .tab {
+            background-color: #87CEEB; /* Sky Blue */
+            border: none;
+            color: black;
+            padding: 11px 24px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 19px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .tab.active {
+            background-color: #5aaed0; /* Darker sky blue for the current page */
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            align-items: flex-start; /* Keep the two columns level at the top */
+            width: 100%;
+            max-width: 1080px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
+            margin-top: 20px;
+            justify-content: center;
+        }
+
+        .left-column {
+            flex: 0 0 35%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .headshot {
+            width: 300px;
+            height: 300px;
+            max-width: 100%;
+            object-fit: cover;
+            object-position: center 25%; /* Keep the face centered in the square crop */
+            border-radius: 8px;
+        }
+
+        .contact-info {
+            margin-top: 18px;
+            font-size: 18px;
+            color: #000;
+            text-align: center;
+        }
+
+        .contact-info p {
+            margin: 6px 0;
+        }
+
+        .contact-heading {
+            font-weight: bold;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .news-box {
+            margin-top: 18px;
+            padding: 12px 16px;
+            background-color: #e6f4e6;
+            border: 2px solid #2e7d32;
+            border-radius: 6px;
+            text-align: center;
+            max-width: 280px;
+        }
+
+        .news-box .news-title {
+            font-weight: bold;
+            color: #2e7d32;
+            margin: 0 0 6px;
+        }
+
+        .news-box p {
+            margin: 0;
+            color: #000;
+        }
+
+        .news-box a {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        /* Button Styles */
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Center the buttons horizontally */
+            margin-top: 15px;
+            width: 100%;
+        }
+
+        .button-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .button {
+            background-color: #87CEEB; /* Sky Blue */
+            border: none;
+            color: black;
+            padding: 8px 15px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .right-column {
+            flex: 1; /* Take up the remaining space in the container */
+            padding: 30px;
+            font-size: 18px;
+            line-height: 1.55;
+        }
+
+        .right-column p {
+            margin: 0 0 16px;
+            color: #000; /* Black text color */
+        }
+
+        .about-me-heading {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="title">
+        William Cerny<span>Ph.D. Candidate in Astronomy at Yale University</span>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-bar">
+        <a href="index.html" class="tab active">Home</a>
+        <a href="science.html" class="tab">Research</a>
+        <a href="travel.html" class="tab">Travel</a>
+        <a href="cv.html" class="tab">CV</a>
+        <a href="https://ui.adsabs.harvard.edu/search/p_=0&q=%20author%3A%22cerny%2Cw%22&sort=date%20desc%2C%20bibcode%20desc"
+            class="tab" target="_blank" rel="noopener">Publications</a>
+        <a href="data.html" class="tab">Codes and Data</a>
+    </div>
+
+    <div class="container">
+        <div class="left-column">
+            <img class="headshot" src="resources/Will%20Cerny-2026-4954.jpg" alt="William Cerny headshot">
+            <div class="contact-info">
+                <div class="contact-heading">Contact Me:</div>
+                <p>william.cerny[at]yale.edu</p>
+                <p>Kline Tower 545, 219 Prospect St<br>New Haven, CT 06511</p>
+            </div>
+            <div class="news-box">
+                <p class="news-title">Breaking News:</p>
+                <p>We've discovered two new Milky Way satellites with the Vera C. Rubin Observatory! <a href="https://arxiv.org/abs/2608.02601" target="_blank" rel="noopener">arxiv:2608.02601</a>, <a href="https://arxiv.org/abs/2609.15872v1" target="_blank" rel="noopener">arxiv:2609.15872</a></p>
+            </div>
+        </div>
+        <div class="right-column">
+            <div class="about-me-heading">
+                About Me
+            </div>
+            <p>
+                I'm Will, a 5th year Ph.D. candidate in the Department of Astronomy at Yale University, where I am an NSF Graduate Research Fellow and a Gruber Science Fellow. My
+                research seeks to observationally identify the low-mass threshold of galaxy formation through the discovery of "ultra-faint"
+                Milky Way satellites and the subsequent measurement of their internal kinematics, dark matter contents, and
+                chemistries through spectroscopy.
+            </p>
+            <p>
+                Much of my discovery work has been carried out as part of the DELVE Survey - a 175+ night effort to image the southern
+                sky with the Dark Energy Camera on the 4m Blanco Telescope in Chile. The spectroscopic component of my work then
+                involves obtaining with the largest optical telescopes on the planet, including the 10m Keck telescopes
+                (Hawai'i), the 8m Gemini telescopes (Hawai'i/Chile), and the 6.5m Magellan telescopes (Chile). This work is now transitioning into a new era with the Vera C. Rubin Observatory, <i>Euclid</i>, and the Nancy Grace Roman Space Telescope.
+            </p>
+            <p>
+                I am fortunate to be able to carry out this work with many wonderful scientists and mentors. My thesis advisor at Yale is
+                Prof. Marla Geha, and I also collaborate closely with Profs. Alex Drlica-Wagner and Alex Ji (UChicago), Prof. Ting Li (Univ. of Toronto), Dr.
+                Josh Simon (Carnegie Obs.), and Dr. Andrew Pace (UVA).
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

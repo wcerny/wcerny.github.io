@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | William Cerny</title>
+    <link rel="icon" type="image/png" href="resources/Favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap">
+    <script>
+        window.MathJax = {
+            tex: { inlineMath: [['\\(', '\\)'], ['$', '$']] }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+    <style>
+        body {
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 18px;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: #000 url('resources/GiantCutout.jpg') center center / cover no-repeat fixed;
+        }
+
+        .title, .subtitle {
+            text-align: center;
+            font-family: 'Merriweather', Georgia, serif;
+            color: #fff;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .title span {
+            display: block;
+            font-size: 18px;
+            font-weight: normal;
+            margin-top: 5px;
+        }
+
+        /* Top Tab Bar */
+        .tab-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 15px;
+        }
+
+        .tab {
+            background-color: #87CEEB; /* Sky Blue */
+            border: none;
+            color: black;
+            padding: 11px 24px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 19px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .tab.active {
+            background-color: #5aaed0;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1313px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
+            margin-top: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .science-card {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            text-align: left;
+            margin: 18px 0; /* vertical padding between cards */
+            border: 3px solid #000;
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .science-card .card-text {
+            padding-top: 6px; /* slight padding so title sits near image top */
+        }
+
+        .science-card img,
+        .science-card .card-img-placeholder {
+            width: 320px;
+            height: 320px; /* square */
+            object-fit: cover;
+            flex-shrink: 0;
+            align-self: center;
+            border-radius: 6px;
+            background-color: #fff; /* white placeholder look */
+        }
+
+        .science-card img {
+            cursor: zoom-in;
+        }
+
+        /* Lightbox overlay */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.85);
+            justify-content: center;
+            align-items: center;
+            cursor: zoom-out;
+            padding: 30px;
+        }
+
+        .lightbox.open {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 95vw;
+            max-height: 95vh;
+            object-fit: contain;
+            border-radius: 6px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        .science-card .card-text h3 {
+            margin: 0 0 8px;
+            font-size: 21px;
+        }
+
+        .science-card .card-text p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+
+        .science-card .card-text h4 {
+            margin: 14px 0 4px;
+            font-size: 16px;
+        }
+
+        .science-card .card-text ul {
+            margin: 0;
+            padding-left: 22px;
+        }
+
+        .science-card .card-text li {
+            margin-bottom: 4px;
+            font-size: 14.5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="title">
+        William Cerny<span>Ph.D. Candidate in Astronomy at Yale University</span>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-bar">
+        <a href="index.html" class="tab">Home</a>
+        <a href="science.html" class="tab active">Research</a>
+        <a href="travel.html" class="tab">Travel</a>
+        <a href="cv.html" class="tab">CV</a>
+        <a href="https://ui.adsabs.harvard.edu/search/p_=0&q=%20author%3A%22cerny%2Cw%22&sort=date%20desc%2C%20bibcode%20desc"
+            class="tab" target="_blank" rel="noopener">Publications</a>
+        <a href="data.html" class="tab">Codes and Data</a>
+    </div>
+
+    <div class="container">
+        <h2>Research</h2>
+
+        <div class="science-card">
+            <img src="resources/SixSatellites.png" alt="Six ultra-faint Milky Way satellites" style="object-fit: contain;">
+            <div class="card-text">
+                <h3>Discovery of Ultra-Faint Dwarf Galaxies and Star Clusters in the Local Universe</h3>
+                <p>As a long-time member of the DECam Local Volume Exploration (DELVE) Survey,
+                    I have led searches for the faintest, least-massive galaxies and star clusters orbiting the Milky Way.
+                    This collaborative effort has yielded nearly twenty satellite discoveries across the southern sky to date,
+                    including several candidates that might represent the least massive galaxies in the universe.
+                    Even as we gear up for a new wave of discovery with <em>Rubin</em>, <em>Roman</em>, and <em>Euclid</em>, I remain actively involved with the discovery, deep imaging, and spectroscopic confirmation of new DELVE discoveries.</p>
+                <h4>Example Publications</h4>
+                <ul>
+                    <li><a href="https://arxiv.org/abs/2608.02601" target="_blank" rel="noopener">Discovery of the Distant, Ultra-Faint Milky Way Satellite Aquarius IV with the Vera C. Rubin Observatory Early Data Preview 2</a></li>
+                    <li><a href="https://arxiv.org/abs/2606.09975" target="_blank" rel="noopener">Discovery and Spectroscopic Characterization of a Distant, Compact Milky Way Satellite in Gemini</a></li>
+                    <li><a href="https://arxiv.org/abs/2410.00981" target="_blank" rel="noopener">Discovery and Spectroscopic Confirmation of Aquarius III: A Low-Mass Milky Way Satellite Galaxy</a></li>
+                    <li><a href="https://arxiv.org/abs/2209.12422" target="_blank" rel="noopener">Six More Ultra-Faint Milky Way Companions Discovered in the DECam Local Volume Exploration Survey</a></li>
+                </ul>
+                <h4>In the News</h4>
+                <ul>
+                    <li><a href="https://earthsky.org/space/1st-ultra-faint-milky-way-satellite-galaxy-aquarius-iv-rubin/" target="_blank" rel="noopener">1st ultra-faint Milky Way satellite galaxy Aquarius IV found by Rubin</a></li>
+                    <li><a href="https://noirlab.edu/public/blog/galactic-neighborhood/" target="_blank" rel="noopener">Getting to Know our Galactic Neighborhood: inside the hunt for the Milky Way&rsquo;s smallest neighbors</a></li>
+                    <li><a href="https://revistapesquisa.fapesp.br/en/two-dwarf-satellite-galaxies-discovered-near-the-milky-way/" target="_blank" rel="noopener">Two dwarf satellite galaxies discovered near the Milky Way</a></li>
+                    <li><a href="https://keckobservatory.org/uma3-u1/" target="_blank" rel="noopener">Faintest Known Star System Orbiting the Milky Way Discovered from Hawai&#x02BB;i</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="science-card">
+            <img src="resources/EridanusIII.jpg" alt="Eridanus III">
+            <div class="card-text">
+                <h3>A Chemodynamical Census of the Milky Way's Ultra-Faint Compact Satellites</h3>
+                <p>Deep, wide-area photometric surveys have uncovered a population of compact
+                    (\(r_{1/2} \approx 1\text{–}15\ \mathrm{pc}\)), extremely-low-mass
+                    (\(M_* \approx 20\text{–}4000\ M_\odot\)) stellar systems
+                    in the Milky Way halo that have very uncertain natures: are they the
+                    least-massive dwarf galaxies or unusually chemically-primitive star clusters?
+                    I have been leading a large-scale spectroscopic effort with
+                    Keck and Magellan to determine these systems' dark matter contents, chemistries, classifications,
+                    orbits, and origins.</p>
+                <h4>Example Publications</h4>
+                <ul>
+                    <li><a href="https://arxiv.org/abs/2602.17652" target="_blank" rel="noopener">A Chemodynamical Census of the Milky Way&rsquo;s Ultra-Faint Compact Satellites. I. A First Population-Level Look at the Internal Kinematics and Metallicities of 19 Extremely-Low-Mass Halo Stellar Systems</a></li>
+                    <li><a href="https://arxiv.org/abs/2510.02431" target="_blank" rel="noopener">No Observational Evidence for Dark Matter Nor a Large Metallicity Spread in the Extreme Milky Way Satellite Ursa Major III / UNIONS 1</a></li>
+                </ul>
+                <h4>In the News</h4>
+                <ul>
+                    <li><a href="https://www.newscientist.com/article/2517610-what-is-a-galaxy-thats-a-surprisingly-difficult-question-to-answer/" target="_blank" rel="noopener">What is a galaxy? That&rsquo;s a surprisingly difficult question to answer</a></li>
+                    <li><a href="https://aasnova.org/2026/03/02/ursa-major-iii-unions-1-dwarf-galaxy-or-star-cluster/" target="_blank" rel="noopener">Ursa Major III/UNIONS 1: Dwarf Galaxy or Star Cluster?</a></li>
+                    <li><a href="https://astrobites.org/2026/02/06/eri-iii_delve-1/" target="_blank" rel="noopener">Is that a galaxy-like star cluster? Or a cluster-like dwarf galaxy?</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="science-card">
+            <img src="resources/ViaFootprint.png" alt="Via Project survey footprint" style="object-fit: contain;">
+            <div class="card-text">
+                <h3>The Via Project: Dwarf Galaxy Survey</h3>
+                <p>The 100-night Via Dwarf Galaxy Survey, planned to begin in 2027, will target
+                    Milky Way satellite galaxies down to the critical mass threshold of galaxy
+                    formation, providing a key spectroscopic complement to the scores of photometric
+                    discoveries anticipated from LSST, <em>Euclid</em>, and <em>Roman</em>. Relying
+                    on twin new stable, high-resolution, multi-fiber spectrographs for the Magellan
+                    and MMT telescopes, Via will directly resolve the velocity dispersions of the
+                    faintest galaxies &mdash; a task that current instruments are unable to achieve.
+                    In tandem, Via will also pursue precision measurements of kinematic perturbations to
+                    stellar streams, map cold gas around the Milky Way in sodium absorption, and obtain
+                    critical spectroscopic follow-up for transients discovered by <em>Rubin</em>/LSST.</p>
+                <p style="margin-top: 1.6em;">Thus far, I have played a leading role in defining the
+                    Dwarf Galaxy Survey science goals and survey strategy, and I eagerly look forward to
+                    early science beginning next year!</p>
+                <h4>Read the Via Science Book here:</h4>
+                <ul>
+                    <li><a href="https://arxiv.org/abs/2606.18332" target="_blank" rel="noopener">The Via Project: Overview of the Science, Instrument, and Survey</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox overlay -->
+    <div class="lightbox" id="lightbox"><img src="" alt=""></div>
+
+    <script>
+        (function () {
+            var lightbox = document.getElementById('lightbox');
+            var lightboxImg = lightbox.querySelector('img');
+
+            document.querySelectorAll('.science-card img').forEach(function (img) {
+                img.addEventListener('click', function () {
+                    lightboxImg.src = img.src;
+                    lightboxImg.alt = img.alt;
+                    lightbox.classList.add('open');
+                });
+            });
+
+            lightbox.addEventListener('click', function () {
+                lightbox.classList.remove('open');
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    lightbox.classList.remove('open');
+                }
+            });
+        })();
+    </script>
+</body>
+
+</html>

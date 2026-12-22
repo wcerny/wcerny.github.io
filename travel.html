@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel | William Cerny</title>
+    <link rel="icon" type="image/png" href="resources/Favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 18px;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: #000 url('resources/GiantCutout.jpg') center center / cover no-repeat fixed;
+        }
+
+        .title, .subtitle {
+            text-align: center;
+            font-family: 'Merriweather', Georgia, serif;
+            color: #fff;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .title span {
+            display: block;
+            font-size: 18px;
+            font-weight: normal;
+            margin-top: 5px;
+        }
+
+        /* Top Tab Bar */
+        .tab-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 15px;
+        }
+
+        .tab {
+            background-color: #87CEEB; /* Sky Blue */
+            border: none;
+            color: black;
+            padding: 11px 24px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 19px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .tab.active {
+            background-color: #5aaed0;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1196px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
+            margin-top: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .year-heading {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: left;
+            margin: 22px 0 8px;
+        }
+
+        .container ul {
+            text-align: left;
+            margin: 0 0 10px;
+            padding-left: 26px;
+        }
+
+        .container li {
+            margin-bottom: 6px;
+        }
+
+        .entry {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: baseline;
+        }
+
+        .entry-date {
+            white-space: nowrap;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="title">
+        William Cerny<span>Ph.D. Candidate in Astronomy at Yale University</span>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-bar">
+        <a href="index.html" class="tab">Home</a>
+        <a href="science.html" class="tab">Research</a>
+        <a href="travel.html" class="tab active">Travel</a>
+        <a href="cv.html" class="tab">CV</a>
+        <a href="https://ui.adsabs.harvard.edu/search/p_=0&q=%20author%3A%22cerny%2Cw%22&sort=date%20desc%2C%20bibcode%20desc"
+            class="tab" target="_blank" rel="noopener">Publications</a>
+        <a href="data.html" class="tab">Codes and Data</a>
+    </div>
+
+    <div class="container">
+        <h2 style="margin-bottom: 4px;">Travel, Conferences, and Workshops</h2>
+        <div style="font-size: 18px; font-weight: normal; margin-bottom: 12px;">(2024&ndash;present)</div>
+        <div class="year-heading">2027</div>
+        <ul>
+            <li><div class="entry"><span>The Threshold of Galaxy Formation: A Tinsley Workshop (New Haven, CT)</span><span class="entry-date">March 2027 (planned)</span></div></li>
+        </ul>
+        <div class="year-heading">2026</div>
+        <ul>
+            <li><div class="entry"><span>Gaia Relay, Flatiron Center for Computational Astrophysics (New York)</span><span class="entry-date">December 2026</span></div></li>
+            <li><div class="entry"><span>Gruber Cosmology Prize Symposium / Illuminating the Cosmos: Chemical Elements in Stars, Planets, Nebulae, and Transient Extra-galactic Events (MPIA, Heidelberg, Germany)</span><span class="entry-date">November 2026</span></div></li>
+            <li><div class="entry"><span>IAU Symposium 411: Star Clusters as Guides to Galaxies: Synergies and New Developments from Space and Ground-Based Surveys (San Carlos de Bariloche, Argentina)</span><span class="entry-date">November 2026</span></div></li>
+            <li><div class="entry"><span>University of Chicago (Chicago, Illinois)</span><span class="entry-date">October 2026</span></div></li>
+            <li><div class="entry"><span>Indiana University Department of Astronomy (Bloomington, Indiana)</span><span class="entry-date">October 2026</span></div></li>
+            <li><div class="entry"><span>Price Prize Visit, Ohio State University CCAPP (Columbus, Ohio)</span><span class="entry-date">September 2026</span></div></li>
+            <li><div class="entry"><span>Princeton University and Flatiron Center for Computational Astrophysics (New Jersey/New York)</span><span class="entry-date">July 2026</span></div></li>
+            <li><div class="entry"><span>Observing run at Cerro Tololo Inter-American Observatory (Coquimbo Region, Chile)</span><span class="entry-date">June 2026</span></div></li>
+        </ul>
+        <div class="year-heading">2025</div>
+        <ul>
+            <li><div class="entry"><span>IAU Symposium 403: The Hidden Beauty of Galactic Outskirts (Córdoba, Andalucía, Spain)</span><span class="entry-date">October 2025</span></div></li>
+            <li><div class="entry"><span>Galactic Frontiers II: Dwarf Galaxies in the Local Volume and Beyond at Dartmouth College (Hanover, New Hampshire)</span><span class="entry-date">June 2025</span></div></li>
+        </ul>
+        <div class="year-heading">2024</div>
+        <ul>
+            <li><div class="entry"><span>Observing run at Cerro Tololo Inter-American Observatory (Coquimbo Region, Chile)</span><span class="entry-date">December 2024</span></div></li>
+            <li><div class="entry"><span>IAU General Assembly (Cape Town, South Africa)</span><span class="entry-date">August 2024</span></div></li>
+            <li><div class="entry"><span>Small Galaxies, Cosmic Questions II Conference at Durham University (Durham, UK)</span><span class="entry-date">July 2024</span></div></li>
+            <li><div class="entry"><span>Dwarf Galaxies, Star Clusters, and Stellar Streams in the LSST Era Conference, University of Chicago (Chicago, Illinois)</span><span class="entry-date">July 2024</span></div></li>
+            <li><div class="entry"><span>NOIRLab Rare Gems in Big Data Conference (Tucson, Arizona)</span><span class="entry-date">May 2024</span></div></li>
+            <li><div class="entry"><span>Astrophysics Seminar, Notre Dame University (South Bend, Indiana)</span><span class="entry-date">February 2024</span></div></li>
+        </ul>
+    </div>
+</body>
+
+</html>

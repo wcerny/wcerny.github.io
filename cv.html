@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | William Cerny</title>
+    <link rel="icon" type="image/png" href="resources/Favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 18px;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: #000 url('resources/GiantCutout.jpg') center center / cover no-repeat fixed;
+        }
+
+        .title, .subtitle {
+            text-align: center;
+            font-family: 'Merriweather', Georgia, serif;
+            color: #fff;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .title span {
+            display: block;
+            font-size: 18px;
+            font-weight: normal;
+            margin-top: 5px;
+        }
+
+        /* Top Tab Bar */
+        .tab-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 15px;
+        }
+
+        .tab {
+            background-color: #87CEEB; /* Sky Blue */
+            border: none;
+            color: black;
+            padding: 11px 24px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 19px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .tab.active {
+            background-color: #5aaed0;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1250px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
+            margin-top: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .cv-card {
+            text-align: left;
+            margin: 8px 0;
+            border: 3px solid #000;
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .cv-card h3 {
+            margin: 0 0 12px;
+            font-size: 21px;
+        }
+
+        .cv-entry {
+            margin-bottom: 16px;
+        }
+
+        .cv-entry:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Institution on the left, dates flush right (LaTeX \hfill equivalent) */
+        .cv-entry-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+        }
+
+        .cv-entry-head .cv-inst {
+            font-size: 17px;
+        }
+
+        .cv-entry-head .cv-date {
+            font-size: 15.5px;
+            white-space: nowrap;
+        }
+
+        .cv-subhead {
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        /* Keyword list: fills row-wise, so 9 items give three rows */
+        .cv-card ul.cv-keywords {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2px 24px;
+        }
+
+        .cv-card ul {
+            margin: 5px 0 0;
+            padding-left: 22px;
+        }
+
+        .cv-card li {
+            margin-bottom: 4px;
+            font-size: 15px;
+        }
+
+        /* Flush-right dates inside a bullet track the bullet's own text size */
+        .cv-card li .cv-entry-head .cv-date {
+            font-size: 15px;
+        }
+
+        /* Sub-bullets sit slightly smaller and tighter under their parent */
+        .cv-card ul ul {
+            margin: 4px 0 6px;
+        }
+
+        .cv-card ul ul li {
+            font-size: 14.5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="title">
+        William Cerny<span>Ph.D. Candidate in Astronomy at Yale University</span>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-bar">
+        <a href="index.html" class="tab">Home</a>
+        <a href="science.html" class="tab">Research</a>
+        <a href="travel.html" class="tab">Travel</a>
+        <a href="cv.html" class="tab active">CV</a>
+        <a href="https://ui.adsabs.harvard.edu/search/p_=0&q=%20author%3A%22cerny%2Cw%22&sort=date%20desc%2C%20bibcode%20desc"
+            class="tab" target="_blank" rel="noopener">Publications</a>
+        <a href="data.html" class="tab">Codes and Data</a>
+    </div>
+
+    <div class="container">
+        <h2>CV</h2>
+
+        <div class="cv-card">
+            <h3>Education</h3>
+
+            <div class="cv-entry">
+                <div class="cv-entry-head">
+                    <span class="cv-inst"><strong>Yale University</strong> (New Haven, CT)</span>
+                    <span class="cv-date">2022&ndash;Present</span>
+                </div>
+                <ul>
+                    <li>Pursuing Ph.D. in Astronomy. Advisor: Prof. Marla Geha</li>
+                    <li>Anticipated Defense: Summer 2027</li>
+                </ul>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-entry-head">
+                    <span class="cv-inst"><strong>University of Chicago</strong> (Chicago, IL)</span>
+                    <span class="cv-date">2018&ndash;2022</span>
+                </div>
+                <ul>
+                    <li>Graduated <em>summa cum laude</em> with B.Sc. in Astrophysics</li>
+                    <li>Honors Thesis: <em>A Guided Search for Ultra-Faint Dwarf Galaxy Satellites of the Milky Way
+                            Along RR Lyrae Sightlines</em>; Advisor: Prof. Alex Drlica-Wagner</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cv-card">
+            <h3>Research Keywords</h3>
+
+            <ul class="cv-keywords">
+                <li>Near-field cosmology</li>
+                <li>Dark matter</li>
+                <li>The threshold of galaxy formation</li>
+                <li>Milky Way satellites</li>
+                <li>Ultra-faint dwarf galaxies</li>
+                <li>Globular clusters</li>
+                <li>Wide-field imaging surveys</li>
+                <li>Stellar spectroscopy</li>
+            </ul>
+        </div>
+
+        <div class="cv-card">
+            <h3>Honors and Awards</h3>
+
+            <ul>
+                <li>
+                    <div class="cv-entry-head">
+                        <span><a href="https://ccapp.osu.edu/news/2026-price-prize-winners-announced" target="_blank" rel="noopener">OSU/CCAPP Price Prize in Cosmology and Astroparticle Physics</a></span>
+                        <span class="cv-date">2026</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="cv-entry-head">
+                        <span>National Science Foundation Graduate Research Fellow</span>
+                        <span class="cv-date">2024&ndash;Present</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="cv-entry-head">
+                        <span>Gruber Science Fellow</span>
+                        <span class="cv-date">2022&ndash;Present</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="cv-entry-head">
+                        <span>American Astronomical Society Chambliss Astronomy Achievement
+                            Student Award</span>
+                        <span class="cv-date">2021</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="cv-entry-head">
+                        <span>NASA/Illinois Space Grant Consortium Undergraduate Scholarship</span>
+                        <span class="cv-date">2021</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="cv-card">
+            <h3>Teaching Experience</h3>
+
+            <div class="cv-entry">
+                <div class="cv-subhead">At Yale:</div>
+                <ul>
+                    <li>Co-Lead Instructor of Record, <a href="https://astro-rps.github.io/" target="_blank"
+                            rel="noopener">Yale Astro Research Preparation Series</a>
+                        (Spring 2024, 2025, 2026)</li>
+                    <li>Teaching Fellow: ASTR 155 (Fall 2022), ASTR 330 (Spring 2023), ASTR 255 (Fall 2023),
+                        ASTR 120 (Summer 2023, Spring 2024)</li>
+                    <li>Observing Assistant, Yale Summer Program in Astrophysics (Summer 2025)</li>
+                </ul>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-subhead">At UChicago:</div>
+                <ul>
+                    <li>Teaching Assistant: ASTR 205 (Fall 2020), ASTR 211 (Spring 2021),
+                        ASTR 11901 (Summer 2022)</li>
+                    <li>Learning Assistant: ASTR 241 (Winter 2022)</li>
+                    <li>Grader: ASTR/PHSC 127 (Fall 2021)</li>
+                    <li>Course Assistant (VCA): MATH 152 (Fall 2019), MATH 153 (Winter 2020)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cv-card">
+            <h3>Outreach</h3>
+
+            <ul>
+                <li>
+                    <div class="cv-entry-head">
+                        <span>Public Observing and/or Event Telescope Assistant,
+                            Yale Leitner Family Observatory</span>
+                        <span class="cv-date">2023&ndash;Present</span>
+                    </div>
+                    <ul>
+                        <li>Across 40+ public observing nights and special events, I have operated the
+                            observatory&rsquo;s telescopes for visitors, helping guests of all ages find targets
+                            at the eyepiece and offering context on what they are seeing.</li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="cv-entry-head">
+                        <span>Science Olympiad Astronomy Event Supervisor / Test Writer,
+                            Yale and/or UChicago</span>
+                        <span class="cv-date">2019&ndash;Present</span>
+                    </div>
+                    <ul>
+                        <li>Science Olympiad is a team competition for U.S. middle- and high-school students.
+                            I wrote, graded, and/or supervised the Astronomy events at tournaments hosted by Yale
+                            and/or UChicago for multiple consecutive years.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
